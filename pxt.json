@@ -1,6 +1,6 @@
 {
     "name":  "zctx-neopixel",
-    "version":  "1.5.0",
+    "version":  "1.6.0",
     "description":  "zctxcode RGB 编程灯扩展",
     "icon":  "https://raw.githubusercontent.com/zctxcode/zctx-neopixel/main/icon.png",
     "license":  "MIT",
