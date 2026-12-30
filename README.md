@@ -2,9 +2,9 @@
 
 ![zctx-neopixel](./icon.png)
 
-Standalone NeoPixel RGB LED extension for micro:bit by **zctxcode**.
+Standalone NeoPixel RGB LED extension for micro:bit by **zctxcode** (default 8 LEDs, full Simplified & Traditional Chinese localization).
 
-Provides the standard NeoPixel blocks under a single `zctx-neopixel` category with Chinese localization.
+Provides the standard NeoPixel blocks under a single `zctx-neopixel` category.
 
 ## Use as Extension
 

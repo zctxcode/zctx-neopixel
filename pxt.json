@@ -1,7 +1,7 @@
 {
     "name":  "zctx-neopixel",
-    "version":  "1.3.0",
-    "description":  "zctxcode standalone NeoPixel LED extension for micro:bit",
+    "version":  "1.4.0",
+    "description":  "zctxcode standalone NeoPixel LED extension for micro:bit (default 8 LEDs, full ZH-CN/ZH-TW)",
     "license":  "MIT",
     "dependencies":  {
                          "core":  "*",
@@ -10,11 +10,14 @@
     "files":  [
                   "README.md",
                   "neopixel.ts",
+                  "_locales/cs/zctx-neopixel-jsdoc-strings.json",
                   "_locales/cs/zctx-neopixel-strings.json",
-                  "_locales/ja/zctx-neopixel-strings.json",
+                  "_locales/de/zctx-neopixel-jsdoc-strings.json",
                   "_locales/de/zctx-neopixel-strings.json",
-                  "_locales/es-ES/zctx-neopixel-strings.json",
+                  "_locales/es-es/zctx-neopixel-strings.json",
+                  "_locales/fr/zctx-neopixel-jsdoc-strings.json",
                   "_locales/fr/zctx-neopixel-strings.json",
+                  "_locales/ja/zctx-neopixel-strings.json",
                   "_locales/zh/zctx-neopixel-strings.json",
                   "_locales/zh-cn/zctx-neopixel-strings.json",
                   "_locales/zh-tw/zctx-neopixel-strings.json"
