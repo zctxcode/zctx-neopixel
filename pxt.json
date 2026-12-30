@@ -1,43 +1,40 @@
 {
-    "name": "zctx-neopixel",
-    "version": "1.0.0",
-    "description": "Standalone NeoPixel LED extension for micro:bit (ZCTX)",
-    "license": "MIT",
-    "icon": "https://raw.githubusercontent.com/zctxcode/zctx-neopixel/main/icon.png",
-    "dependencies": {
-        "core": "*",
-        "ws2812b": "github:microsoft/pxt-ws2812b#v0.1.1"
-    },
-    "files": [
-        "README.md",
-        "neopixel.ts",
-		"_locales/cs/neopixel-strings.json",
-		"_locales/cs/neopixel-jsdoc-strings.json",
-        "_locales/ja/neopixel-strings.json",
-        "_locales/de/neopixel-strings.json",
-        "_locales/de/neopixel-jsdoc-strings.json",
-        "_locales/es-ES/neopixel-strings.json",
-        "_locales/fr/neopixel-strings.json",
-        "_locales/fr/neopixel-jsdoc-strings.json",
-        "_locales/zh/neopixel-strings.json",
-        "_locales/zh-cn/zctx-neopixel-strings.json",
-        "_locales/zh-tw/zctx-neopixel-strings.json"
-    ],
-    "testFiles": [
-        "neotest.ts"
-    ],
-    "public": true,
-    "supportedTargets": [
-        "microbit"
-    ],
-    "preferredEditor": "tsprj",
-    "yotta": {
-        "config": {
-            "microbit-dal": {
-                "bluetooth": {
-                    "enabled": 0
-                }
-            }
-        }
-    }
+    "name":  "zctx-neopixel",
+    "version":  "1.2.0",
+    "description":  "Standalone NeoPixel LED extension for micro:bit (ZCTX)",
+    "license":  "MIT",
+    "dependencies":  {
+                         "core":  "*",
+                         "ws2812b":  "github:microsoft/pxt-ws2812b#v0.1.1"
+                     },
+    "files":  [
+                  "README.md",
+                  "neopixel.ts",
+                  "_locales/cs/zctx-neopixel-strings.json",
+                  "_locales/ja/zctx-neopixel-strings.json",
+                  "_locales/de/zctx-neopixel-strings.json",
+                  "_locales/es-ES/zctx-neopixel-strings.json",
+                  "_locales/fr/zctx-neopixel-strings.json",
+                  "_locales/zh/zctx-neopixel-strings.json",
+                  "_locales/zh-cn/zctx-neopixel-strings.json",
+                  "_locales/zh-tw/zctx-neopixel-strings.json"
+              ],
+    "testFiles":  [
+                      "neotest.ts"
+                  ],
+    "public":  true,
+    "supportedTargets":  [
+                             "microbit"
+                         ],
+    "preferredEditor":  "tsprj",
+    "yotta":  {
+                  "config":  {
+                                 "microbit-dal":  {
+                                                      "bluetooth":  {
+                                                                        "enabled":  0
+                                                                    }
+                                                  }
+                             }
+              },
+    "icon":  "https://raw.githubusercontent.com/zctxcode/zctx-neopixel/main/icon.png"
 }

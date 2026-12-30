@@ -1,5 +1,5 @@
 {
-  "neopixel|block": "zctx-neopixel",
-  "neopixel.Strip.range|block": "%strip| 从像素%start|开始 长度%length|颗LED",
-  "neopixel.create|block": "引脚%pin|初始化灯带|%numleds|颗LED（模式%mode|）"
+    "neopixel|block":  "zctx-neopixel",
+    "neopixel.create|block":  "引脚 %pin 接入 %numleds 颗灯珠（模式 %mode）",
+    "neopixel.Strip.range|block":  "%strip 从第 %start 颗开始 长度 %length 颗灯珠"
 }
