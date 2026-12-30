@@ -1,8 +1,8 @@
 # zctx-neopixel
 
-Independent RGB / NeoPixel LED extension for micro:bit, split from `zctx-board-v4`.
+Standalone NeoPixel RGB LED extension for micro:bit (ZCTX).
 
-Defaults to 4 onboard RGB LEDs on pin `P12` (`NeoPixelMode.RGB`), while keeping full access to the standard `neopixel` strip blocks.
+Custom `zctxNeopixel` wrapper blocks have been removed so importing this extension exposes only the verified standard `Neopixel` blocks (without duplicate categories).
 
 ## Use as Extension
 
