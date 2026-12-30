@@ -1,0 +1,11 @@
+{
+  "zctxNeopixel|block": "zctxRGB",
+  "zctxNeopixel.RGB_Program|block": "RGB編程燈",
+  "zctxNeopixel.setBrightness|block": "設定RGB亮度 %brightness",
+  "zctxNeopixel.showColor|block": "全部RGB燈設為 %color",
+  "zctxNeopixel.showRGB|block": "全部RGB燈 R %r G %g B %b",
+  "zctxNeopixel.setPixelColor|block": "RGB燈 %index 設為 %color",
+  "zctxNeopixel.setPixelRGB|block": "RGB燈 %index R %r G %g B %b",
+  "zctxNeopixel.showRainbow|block": "顯示彩虹漸變 %startHue 到 %endHue",
+  "zctxNeopixel.clear|block": "關閉所有RGB燈"
+}

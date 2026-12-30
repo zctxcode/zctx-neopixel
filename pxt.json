@@ -1,0 +1,29 @@
+{
+    "name": "zctx-neopixel",
+    "version": "1.0.0",
+    "description": "Standalone RGB / NeoPixel LED extension for micro:bit (ZCTX)",
+    "license": "MIT",
+    "icon": "https://raw.githubusercontent.com/zctxcode/zctx-neopixel/main/icon.png",
+    "dependencies": {
+        "core": "*",
+        "neopixel": "github:microsoft/pxt-neopixel"
+    },
+    "files": [
+        "README.md",
+        "main.ts",
+        "_locales/zh-cn/zctx-neopixel-strings.json",
+        "_locales/zh-tw/zctx-neopixel-strings.json"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "public": true,
+    "targetVersions": {
+        "target": "6.0.28",
+        "targetId": "microbit"
+    },
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "tsprj"
+}
