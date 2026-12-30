@@ -1,7 +1,8 @@
 {
     "name":  "zctx-neopixel",
-    "version":  "1.4.0",
-    "description":  "zctxcode standalone NeoPixel LED extension for micro:bit (default 8 LEDs, full ZH-CN/ZH-TW)",
+    "version":  "1.5.0",
+    "description":  "zctxcode RGB 编程灯扩展",
+    "icon":  "https://raw.githubusercontent.com/zctxcode/zctx-neopixel/main/icon.png",
     "license":  "MIT",
     "dependencies":  {
                          "core":  "*",
@@ -10,34 +11,20 @@
     "files":  [
                   "README.md",
                   "neopixel.ts",
-                  "_locales/cs/zctx-neopixel-jsdoc-strings.json",
                   "_locales/cs/zctx-neopixel-strings.json",
-                  "_locales/de/zctx-neopixel-jsdoc-strings.json",
                   "_locales/de/zctx-neopixel-strings.json",
                   "_locales/es-es/zctx-neopixel-strings.json",
-                  "_locales/fr/zctx-neopixel-jsdoc-strings.json",
                   "_locales/fr/zctx-neopixel-strings.json",
                   "_locales/ja/zctx-neopixel-strings.json",
-                  "_locales/zh/zctx-neopixel-strings.json",
                   "_locales/zh-cn/zctx-neopixel-strings.json",
                   "_locales/zh-tw/zctx-neopixel-strings.json"
               ],
     "testFiles":  [
-                      "neotest.ts"
+                      "test.ts"
                   ],
     "public":  true,
     "supportedTargets":  [
                              "microbit"
                          ],
-    "preferredEditor":  "tsprj",
-    "yotta":  {
-                  "config":  {
-                                 "microbit-dal":  {
-                                                      "bluetooth":  {
-                                                                        "enabled":  0
-                                                                    }
-                                                  }
-                             }
-              },
-    "icon":  "https://raw.githubusercontent.com/zctxcode/zctx-neopixel/main/icon.png"
+    "preferredEditor":  "tsprj"
 }

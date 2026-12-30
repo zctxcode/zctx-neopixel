@@ -2,23 +2,17 @@
 
 ![zctx-neopixel](./icon.png)
 
-Standalone NeoPixel RGB LED extension for micro:bit by **zctxcode** (default 8 LEDs, full Simplified & Traditional Chinese localization).
-
-Provides the standard NeoPixel blocks under a single `zctx-neopixel` category.
+zctxcode RGB 编程灯扩展（默认 8 颗灯珠，完整中/繁/多语言支持）。
 
 ## Use as Extension
 
-This repository can be added as an **extension** in MakeCode.
-
 * open [https://makecode.microbit.org/](https://makecode.microbit.org/)
-* click on **New Project**
-* click on **Extensions** under the gearwheel menu
+* click on **New Project** -> **Extensions**
 * search for **https://github.com/zctxcode/zctx-neopixel** and import
 
 ## Author & License
 
-Author: **zctxcode**  
-License: MIT
+Author: **zctxcode** · License: MIT
 
 ## Supported targets
 
