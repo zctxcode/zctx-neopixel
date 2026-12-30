@@ -1,5 +1,8 @@
 {
     "neopixel|block":  "zctx-neopixel",
+    "NeoPixelMode.RGB|block":  "RGB (GRB順序)",
+    "NeoPixelMode.RGBW|block":  "RGB+W",
+    "NeoPixelMode.RGB_RGB|block":  "RGB (RGB順序)",
     "neopixel.create|block":  "引腳 %pin 接入 %numleds 顆燈珠（模式 %mode）",
     "neopixel.Strip.range|block":  "%strip 從第 %start 顆開始 長度 %length 顆燈珠"
 }

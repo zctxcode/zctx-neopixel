@@ -1,3 +1,9 @@
+/*
+Copyright (c) 2026 zctxcode
+Author: zctxcode
+Repository: https://github.com/zctxcode/zctx-neopixel
+*/
+
 /**
  * Well known colors for a NeoPixel strip
  */

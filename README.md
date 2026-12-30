@@ -2,9 +2,9 @@
 
 ![zctx-neopixel](./icon.png)
 
-Standalone NeoPixel RGB LED extension for micro:bit (ZCTX).
+Standalone NeoPixel RGB LED extension for micro:bit by **zctxcode**.
 
-Uses the verified standard NeoPixel blocks under a single `zctx-neopixel` category (no duplicate wrapper blocks).
+Provides the standard NeoPixel blocks under a single `zctx-neopixel` category with Chinese localization.
 
 ## Use as Extension
 
@@ -15,9 +15,10 @@ This repository can be added as an **extension** in MakeCode.
 * click on **Extensions** under the gearwheel menu
 * search for **https://github.com/zctxcode/zctx-neopixel** and import
 
-## License
+## Author & License
 
-MIT
+Author: **zctxcode**  
+License: MIT
 
 ## Supported targets
 

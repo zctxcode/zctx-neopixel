@@ -1,3 +1,9 @@
+/*
+Copyright (c) 2026 zctxcode
+Author: zctxcode
+Repository: https://github.com/zctxcode/zctx-neopixel
+*/
+
 {
     let strip = neopixel.create(DigitalPin.P0, 24, NeoPixelMode.RGB);
     strip.setPixelColor(0, 0xff0000)
