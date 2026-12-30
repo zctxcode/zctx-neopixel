@@ -1,8 +1,10 @@
 # zctx-neopixel
 
+![zctx-neopixel](./icon.png)
+
 Standalone NeoPixel RGB LED extension for micro:bit (ZCTX).
 
-Custom `zctxNeopixel` wrapper blocks have been removed so importing this extension exposes only the verified standard `Neopixel` blocks (without duplicate categories).
+Uses the verified standard NeoPixel blocks under a single `zctx-neopixel` category (no duplicate wrapper blocks).
 
 ## Use as Extension
 
